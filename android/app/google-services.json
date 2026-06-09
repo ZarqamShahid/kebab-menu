@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "263084107939",
+    "project_id": "kebabdisufyan-22cdb",
+    "storage_bucket": "kebabdisufyan-22cdb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:263084107939:android:7aba1ade7b66ceedea3716",
+        "android_client_info": {
+          "package_name": "com.zarqam.kebabdisufyan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNJBR2YxjVdydMjmzyoE-He7snTZ03nUk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
